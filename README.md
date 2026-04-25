@@ -1,70 +1,36 @@
-# CIFAR-10 Classification: ANN vs CNN vs Hybrid Models
+# 🧠 CIFAR-10 Architecture Comparison
 
-## Overview
-This project compares three neural network architectures for image classification on the CIFAR-10 dataset:
+[![Framework](https://img.shields.io/badge/Framework-PyTorch-red.svg)](#)
+[![Dataset](https://img.shields.io/badge/Dataset-CIFAR--10-blue.svg)](#)
 
-- Artificial Neural Network (ANN)
-- Convolutional Neural Network (CNN)
-- Hybrid CNN + ANN model
+> An empirical benchmark comparing ANN, CNN, and Hybrid neural network architectures for image classification.
 
-The objective is to evaluate how architecture choice impacts performance on a standard image classification benchmark.
+## 📖 Overview
+Selecting the right neural network architecture is a balance between computational cost and predictive accuracy. This project trains and evaluates three distinct deep learning architectures on the CIFAR-10 dataset to clearly demonstrate the spatial superiority of Convolutional Neural Networks over traditional dense networks.
 
----
+## ✨ Key Features
+- **Multi-Model Training**: Ground-up implementations of:
+  - Artificial Neural Network (ANN)
+  - Convolutional Neural Network (CNN)
+  - Custom Hybrid Architecture
+- **Performance Benchmarking**: Comparative analysis of training times, parameter counts, and validation accuracy.
+- **Feature Visualization**: Extraction and plotting of intermediate activation maps to understand how convolutions "see" the data.
 
-## Dataset
-- CIFAR-10 (10 classes of images)
-- 60,000 images (50k training, 10k testing)
+## 📁 Repository Structure
+```text
+.
+├── cifar10_ann_cnn_hybrid_comparison.ipynb   # Main experimental notebook
+├── requirements.txt                          # Python dependencies
+└── README.md                                 # Project documentation
+```
 
----
-
-## Models Implemented
-
-### 1. Artificial Neural Network (ANN)
-- Fully connected layers
-- No spatial feature extraction
-- Serves as a baseline
-
-### 2. Convolutional Neural Network (CNN)
-- Convolution + pooling layers
-- Learns spatial features
-- Significantly better performance
-
-### 3. Hybrid Model
-- CNN feature extractor
-- ANN classifier head
-- Combines representation + classification
-
----
-
-## Results
-
-| Model   | Accuracy |
-|--------|---------|
-| ANN    | ~58%    |
-| CNN    | ~88%    |
-| Hybrid | ~85%    |
-
----
-
-## Key Insights
-- CNN significantly outperforms ANN for image tasks  
-- Feature extraction is critical for visual data  
-- Hybrid models can perform well but do not always surpass pure CNN  
-
----
-
-## Technologies Used
-- PyTorch
-- NumPy
-- Matplotlib
-
----
-
-## How to Run
-1. Open the notebook:
-2. Run all cells in order
-
----
-
-## Notes
-This project demonstrates fundamental differences between fully connected and convolution-based architectures for image classification.
+## 🚀 Setup & Usage
+1. Clone the repository and navigate to the directory.
+2. Install the required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Run the notebook to reproduce the benchmarks and view the feature maps:
+   ```bash
+   jupyter notebook cifar10_ann_cnn_hybrid_comparison.ipynb
+   ```
